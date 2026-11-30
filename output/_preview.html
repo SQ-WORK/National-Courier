@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>National Courier — CSS Components Preview (Run 1.1)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=JetBrains+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===================== SITE HEADER ===================== -->
+<header class="site-header">
+  <div class="container-wide site-header__inner">
+    <a href="/" class="brand">
+      <span class="brand__mark">N</span>
+      <span class="brand__text">National<span class="accent">Courier</span></span>
+    </a>
+    <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Open navigation">
+      <span class="nav-toggle__icon"></span>
+    </button>
+    <nav class="site-nav" data-site-nav aria-label="Main">
+      <div class="site-nav__group" data-nav-group>
+        <button class="site-nav__group-label" data-nav-group-label>Telecom</button>
+        <div class="site-nav__sublist">
+          <a class="site-nav__sublink" href="/jazz-internet-packages/">Jazz Packages</a>
+          <a class="site-nav__sublink" href="/telenor-internet-packages/">Telenor Packages</a>
+          <a class="site-nav__sublink" href="/ufone-internet-packages/">Ufone Packages</a>
+          <a class="site-nav__sublink" href="/zong-internet-packages/">Zong Packages</a>
+        </div>
+      </div>
+      <div class="site-nav__group" data-nav-group>
+        <button class="site-nav__group-label" data-nav-group-label>Bills</button>
+        <div class="site-nav__sublist">
+          <a class="site-nav__sublink" href="/lesco-bill-online-check/">LESCO Bill</a>
+          <a class="site-nav__sublink" href="/k-electric-bill-online-check/">K-Electric Bill</a>
+          <a class="site-nav__sublink" href="/sngpl-bill-online-check/">SNGPL Gas Bill</a>
+        </div>
+      </div>
+      <div class="site-nav__group" data-nav-group>
+        <button class="site-nav__group-label" data-nav-group-label>Tools</button>
+        <div class="site-nav__sublist">
+          <a class="site-nav__sublink" href="/electricity-bill-calculator/">Electricity Bill</a>
+          <a class="site-nav__sublink" href="/income-tax-calculator/">Income Tax</a>
+          <a class="site-nav__sublink" href="/pta-tax-calculator/">PTA Tax</a>
+          <a class="site-nav__sublink" href="/zakat-calculator/">Zakat</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ===================== HERO (homepage-style) ===================== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__inner">
+      <span class="hero__kicker">⚡ Components Preview · Run 1.1</span>
+      <h1 class="hero__title">
+        Half of WhatsApp Pakistan is <span class="strike">completely wrong</span>
+        about <span class="accent">how this stuff actually works</span>.
+      </h1>
+      <p class="hero__lede">
+        Telecom packages, BISP, NADRA, tax filing, PTA registration — every topic
+        comes with a forwarded-message myth that costs people time and money.
+        We bust them, then show what works.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BREADCRUMBS + MAIN ARTICLE ===================== -->
+<div class="container">
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/all-cm-punjab-schemes/">CM Punjab Schemes</a></li>
+      <li aria-current="page">CM Punjab Laptop Scheme</li>
+    </ol>
+  </nav>
+
+  <main class="page">
+    <article class="article">
+
+      <h1 class="article__title">How to Apply for CM Punjab Laptop Scheme Online</h1>
+      <p class="article__lede">
+        Three things you've probably heard about the Punjab Laptop Scheme are
+        wrong. Stamp paper, political quotas, agent fees — all WhatsApp residue
+        from the 2019 process. Here's what actually happens on the current portal.
+      </p>
+
+      <!-- ===== MYTHS BOX ===== -->
+      <div class="myths-box" role="region" aria-label="Common myths about this topic">
+        <div class="myths-box__label">Common Myths About the Punjab Laptop Scheme</div>
+        <ul class="myths-list">
+          <li><strong>Myth:</strong> You need a stamp paper and notarized affidavit to apply.</li>
+          <li><strong>Myth:</strong> The merit list is decided politically — only ruling-party supporters get selected.</li>
+          <li><strong>Myth:</strong> You have to physically visit the DC office or HEC headquarters.</li>
+          <li><strong>Myth:</strong> Agents charging Rs. 500 to "process the application" are necessary.</li>
+        </ul>
+      </div>
+
+      <h2>Myth 1: The stamp paper rumour</h2>
+
+      <!-- ===== MYTH-BUST PATTERN (the Forward Killer signature) ===== -->
+      <div class="myth-bust">
+        <div class="fwd-bubble">
+          <span class="fwd-x" aria-hidden="true">×</span>
+          <div class="fwd-label">Forwarded many times</div>
+          <div class="fwd-msg">
+            "Bhai sab pehle Rs. 100 ka stamp paper le k aao, oath commissioner se attest karwao, phir HEC office mein submit karna hai. Online application form bhi accept nahi karta agar stamp nahi laga ho."
+          </div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-verified">
+            <span class="fact-tick" aria-hidden="true">✓</span>
+            National Courier — Verified
+          </div>
+          <div class="fact-body">
+            <p>No stamp paper. No attestation. No HEC office visit. The PMYIP portal accepts a CNIC scan only — and has since the March 2023 portal revision.</p>
+            <p>The stamp-paper rule was retired three years ago. Some streetside agents still charge Rs. 500 to "process" applications because most students don't know the rule changed.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>Myth 2: Political quota allocation</h2>
+
+      <div class="myth-bust">
+        <div class="fwd-bubble">
+          <span class="fwd-x" aria-hidden="true">×</span>
+          <div class="fwd-label">Forwarded many times</div>
+          <div class="fwd-msg">
+            "Yeh scheme sirf PML-N walon ko laptops deti hai. Merit list pehle se fixed hoti hai. Apply karne ka fayda nahi."
+          </div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-verified">
+            <span class="fact-tick" aria-hidden="true">✓</span>
+            National Courier — Verified
+          </div>
+          <div class="fact-body">
+            <p>Merit list is auto-computed from HEC grades, not political affiliation. The list itself is published quarterly at <a href="#">pmyip.punjab.gov.pk</a> — anyone can verify they're on it.</p>
+            <p>Allocation <em>by district</em> uses a population quota, which means seat counts vary by district. That's quota, not rigging.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== CALLOUT EXAMPLE ===== -->
+      <div class="callout callout--info">
+        <div class="callout__label">Quick check</div>
+        <p>Before applying, confirm you meet the 70% intermediate grade floor. The portal will reject you immediately if your grades fall below — and there's no appeal path. <a href="#">Check the full eligibility criteria here.</a></p>
+      </div>
+
+      <h2>The Actual Process — What Real Application Looks Like</h2>
+      <p>Once the myths are out of the way, the process is straightforward. Five steps, maybe ten minutes if your CNIC scan is ready.</p>
+
+      <ol>
+        <li>Open the PMYIP portal at <code>pmyip.punjab.gov.pk/apply</code>.</li>
+        <li>Enter your CNIC and HEC roll number. The system auto-fetches your transcript.</li>
+        <li>Upload a scanned CNIC (front and back).</li>
+        <li>Submit. You'll get a tracking ID via SMS within ten minutes.</li>
+        <li>Check status weekly — final merit list is published quarterly.</li>
+      </ol>
+
+      <!-- ===== DATA TABLE ===== -->
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>Example: scheme allocation by district (2024 cycle)</caption>
+          <thead>
+            <tr>
+              <th>District</th>
+              <th>Population Share</th>
+              <th>Allocated Laptops</th>
+              <th>Cutoff Merit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Lahore</td><td class="num">8.2%</td><td class="num">2,460</td><td class="num">78.5%</td></tr>
+            <tr><td>Faisalabad</td><td class="num">5.1%</td><td class="num">1,530</td><td class="num">81.2%</td></tr>
+            <tr><td>Multan</td><td class="num">3.4%</td><td class="num">1,020</td><td class="num">79.0%</td></tr>
+            <tr><td>Rawalpindi</td><td class="num">4.8%</td><td class="num">1,440</td><td class="num">80.4%</td></tr>
+            <tr><td>Gujranwala</td><td class="num">3.0%</td><td class="num">900</td><td class="num">77.8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Dial <span class="dial-code">*8171#</span> if you also want to check BISP eligibility while you're at it — different scheme, same SMS-based verification.</p>
+
+      <!-- ===== CALCULATOR WRAPPER PREVIEW ===== -->
+      <div class="calc-tool">
+        <div class="calc-tool__head">
+          <div class="calc-tool__title">Quick Eligibility Calculator</div>
+          <div class="calc-tool__sub">Plug in your numbers — find out if you'd pass the cutoff.</div>
+        </div>
+        <div class="calc-tool__fields">
+          <div class="calc-field">
+            <label for="demo-marks">Intermediate %</label>
+            <input id="demo-marks" type="number" placeholder="e.g. 78" min="0" max="100">
+          </div>
+          <div class="calc-field">
+            <label for="demo-district">District</label>
+            <select id="demo-district">
+              <option>Lahore</option>
+              <option>Faisalabad</option>
+              <option>Multan</option>
+              <option>Rawalpindi</option>
+            </select>
+          </div>
+        </div>
+        <div class="calc-actions">
+          <button type="button" class="btn btn--primary">Check eligibility</button>
+          <button type="button" class="btn btn--ghost">Reset</button>
+        </div>
+        <div class="calc-result" data-active="true">
+          <div class="calc-result__head">Result</div>
+          <div class="calc-result__main">Likely eligible</div>
+          <div class="calc-result__breakdown">
+            Your 78% is above Lahore's 2024 cutoff of 78.5% — borderline. Apply early.
+            <dl>
+              <dt>District cutoff</dt><dd>78.5%</dd>
+              <dt>Your margin</dt><dd>-0.5%</dd>
+              <dt>Allocated seats</dt><dd>2,460</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== FAQ ACCORDION ===== -->
+      <section class="faq">
+        <h2 class="faq__title">Frequently Asked Questions</h2>
+        <div class="faq__list">
+          <div class="faq__item" data-faq-item data-open="true">
+            <button class="faq__question" data-faq-question aria-expanded="true">
+              Do I really not need a stamp paper to apply?
+            </button>
+            <div class="faq__answer">
+              <p>You really don't. The stamp paper requirement was removed in the March 2023 portal upgrade. Anyone telling you otherwise — Facebook groups, neighbourhood agents, older YouTube videos — is working from outdated information.</p>
+            </div>
+          </div>
+          <div class="faq__item" data-faq-item data-open="false">
+            <button class="faq__question" data-faq-question aria-expanded="false">
+              What if I don't have an HEC roll number yet?
+            </button>
+            <div class="faq__answer">
+              <p>You need it. The scheme is HEC-linked. If you're newly enrolled at a recognized university, your HEC roll number is usually generated within 30 days of registration. Your university's exam section can confirm.</p>
+            </div>
+          </div>
+          <div class="faq__item" data-faq-item data-open="false">
+            <button class="faq__question" data-faq-question aria-expanded="false">
+              How long does selection take?
+            </button>
+            <div class="faq__answer">
+              <p>Merit lists publish quarterly. If you apply mid-cycle, expect 3–4 months before your name appears (or doesn't) on the published list at pmyip.punjab.gov.pk.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== RELATED LINKS ===== -->
+      <aside class="related" aria-label="Related guides">
+        <h2 class="related__title">Related guides</h2>
+        <div class="related__list">
+          <a class="related__link" href="/cm-punjab-laptop-scheme-eligibility/">CM Punjab Laptop Scheme eligibility criteria</a>
+          <a class="related__link" href="/cm-punjab-laptop-scheme-merit-list/">How to check your merit list result</a>
+          <a class="related__link" href="/honhaar-scholarship-apply-online/">Honhaar Scholarship — the other big Punjab scheme</a>
+          <a class="related__link" href="/bisp-eligibility-check-8171/">Check BISP eligibility via 8171</a>
+        </div>
+      </aside>
+
+    </article>
+  </main>
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container-wide">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-col__heading">Telecom</div>
+        <ul class="footer-col__list">
+          <li><a href="/jazz-internet-packages/">Jazz Internet</a></li>
+          <li><a href="/telenor-internet-packages/">Telenor Internet</a></li>
+          <li><a href="/ufone-call-packages/">Ufone Calls</a></li>
+          <li><a href="/zong-sms-packages/">Zong SMS</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col__heading">Schemes</div>
+        <ul class="footer-col__list">
+          <li><a href="/all-cm-punjab-schemes/">All CM Punjab schemes</a></li>
+          <li><a href="/bisp-eligibility-check-8171/">BISP eligibility</a></li>
+          <li><a href="/ehsaas-program-eligibility-check/">Ehsaas Program</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col__heading">Tools</div>
+        <ul class="footer-col__list">
+          <li><a href="/electricity-bill-calculator/">Electricity Bill</a></li>
+          <li><a href="/income-tax-calculator/">Income Tax</a></li>
+          <li><a href="/zakat-calculator/">Zakat</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col__heading">Bills</div>
+        <ul class="footer-col__list">
+          <li><a href="/lesco-bill-online-check/">LESCO</a></li>
+          <li><a href="/k-electric-bill-online-check/">K-Electric</a></li>
+          <li><a href="/sngpl-bill-online-check/">SNGPL Gas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <div class="brand"><span class="brand__mark">N</span><span class="brand__text">National<span class="accent">Courier</span></span></div>
+      <div>© 2026 NationalCourier.pk · Information site, not a service provider · Verify all government rates and rules at official portals.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
